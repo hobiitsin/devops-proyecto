@@ -1,0 +1,18 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Infraestructura basica con EC2 y S3
+
+Resources:
+
+  MiBucketS3:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: cloudformation-javier-mayo-2026
+
+  MiInstanciaEC2:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: t3.micro
+      ImageId: ami-00403f401ee6a4b98
+      Tags:
+        - Key: Name
+          Value: devops-cloudformation

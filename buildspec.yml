@@ -1,0 +1,14 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.11
+  build:
+    commands:
+      - echo "Construyendo el proyecto..."
+      - pip install flask
+      - echo "Build completado exitosamente"
+  post_build:
+    commands:
+      - echo "Pipeline finalizado"
